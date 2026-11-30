@@ -59,9 +59,11 @@ As with any internet connection, the RPC node and the relay see your IP address.
 
 **The pairing relay cannot read what passes through it.** Your phone and your computer agree on a key from the code
 gnokey-pair shows (SPAKE2), and every message is encrypted end to end with it. The relay only passes messages
-between the two while a pairing is in progress, and keeps no record of pairings once they end.
-Like any internet service, the relay's servers may record technical logs, which include IP addresses, to keep the
-service secure and running; they are not used for anything else.
+between the two while a pairing is in progress. It deletes a pairing when it ends, or at the latest about 15 minutes
+after its last message, and it does not record IP addresses.
+
+The default relay is reached through Cloudflare, which carries the connection and, like any network provider, sees
+your IP address. Cloudflare processes it under its own [privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Who receives your data
 
@@ -69,7 +71,7 @@ service secure and running; they are not used for anything else.
 - **The gno.land network**: a transaction you sign is public and permanent. Neither Berty Technologies nor anyone
   else can change or delete it.
 - **Berty Technologies**, as the operator of the default pairing relay, receives encrypted messages it cannot read,
-  as described above.
+  as described above, and **Cloudflare**, which carries the connection to it.
 - **The web application that sent a request**, when you accept it (GnoConnect): it receives the answer you
   approved, such as your address, a transaction hash or a signed transaction.
 
