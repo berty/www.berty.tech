@@ -25,9 +25,8 @@ reporting. Berty Technologies receives none of your data, with the exception des
 ### gno.land
 
 **gno.land** is a public blockchain. Everything written to it (transactions, addresses, amounts, call arguments) is
-public, can be read by anyone, and cannot be deleted. The application reaches it through an RPC node, which you
-choose in Settings → Network: gno.land mainnet (`rpc.gno.land`) by default, the Onyx test network
-(`rpc.onyx.testnets.gno.land`), both run by gno.land, or a node of your own.
+public, can be read by anyone, and cannot be deleted. The application reaches it through an RPC node: by default
+one run by gno.land, or another you choose in Settings → Network.
 
 ### Session key
 
