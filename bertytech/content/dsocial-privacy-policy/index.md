@@ -134,5 +134,5 @@ The application is not directed at children.
 
 If you want to reach us, or you have questions about this privacy policy, please get in touch with us at:
 
-- Email: contact@berty.tech
+- Email: hello@berty.tech
 - Postal mail: Berty Technologies, 96 Boulevard Bessières, 75017 Paris, FRANCE
