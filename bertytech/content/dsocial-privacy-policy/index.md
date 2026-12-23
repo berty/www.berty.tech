@@ -5,7 +5,7 @@ type: fakepost
 
 # dSocial Application
 
-Last updated: December 21, 2026
+Last updated: December 23, 2026
 
 ## Foreword
 
@@ -128,7 +128,8 @@ anyone.
 
 ## Children
 
-The application is not directed at children.
+The application is not directed at children. How dSocial fights child sexual abuse and exploitation is described in
+the [dSocial child safety standards](https://berty.tech/dsocial-child-safety-standards).
 
 ## Contacts
 
